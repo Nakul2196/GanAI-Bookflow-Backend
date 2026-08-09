@@ -1,0 +1,10 @@
+.env
+*.json
+!agent/salon_profile.json
+!agent/services_catalog.json
+!package.json
+!package-lock.json
+__pycache__/
+.venv/
+venv/
+bot_test_results.txt

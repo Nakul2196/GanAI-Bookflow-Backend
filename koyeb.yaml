@@ -1,0 +1,53 @@
+# ═══════════════════════════════════════════════════════════════
+# ClinicFlow — Koyeb Deployment Configuration
+# Free tier: 1 instance, 256MB RAM, 0.1 CPU
+# ═══════════════════════════════════════════════════════════════
+
+name: clinicflow
+type: web
+
+definition:
+  name: clinicflow
+  instance_types:
+    - type: free
+  regions:
+    - par  # Paris (closest to Asia for free tier)
+  scaling:
+    min: 1
+    max: 1
+  env:
+    - key: SUPABASE_URL
+      value: ""
+    - key: SUPABASE_SERVICE_KEY
+      value: ""
+    - key: GEMINI_API_KEY
+      value: ""
+    - key: WHATSAPP_PHONE_ID
+      value: ""
+    - key: WHATSAPP_TOKEN
+      value: ""
+    - key: WHATSAPP_VERIFY_TOKEN
+      value: "clinicflow_verify_2024"
+    - key: WHATSAPP_APP_ID
+      value: ""
+    - key: WHATSAPP_APP_SECRET
+      value: ""
+    - key: GOOGLE_SERVICE_ACCOUNT_KEY_PATH
+      value: "./google-credentials.json"
+    - key: GOOGLE_CALENDAR_ID
+      value: "primary"
+    - key: CLINIC_ID
+      value: ""
+    - key: BASE_URL
+      value: ""
+    - key: ENVIRONMENT
+      value: "production"
+  ports:
+    - port: 8000
+      protocol: http
+  health_checks:
+    - path: /health
+      port: 8000
+      grace_period: 30
+  docker:
+    dockerfile: Dockerfile

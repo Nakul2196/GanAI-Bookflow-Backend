@@ -1,0 +1,87 @@
+{
+  "note": "Edit this file to change menu, prices, and descriptions. Run seed_data.py to sync to database, or the bot uses live DB when available.",
+  "categories": [
+    {
+      "name": "Signature IV Drips",
+      "services": [
+        {
+          "name": "Hydration Boost",
+          "duration_minutes": 30,
+          "price": 299,
+          "description": "Saline + electrolytes. Fast rehydration."
+        },
+        {
+          "name": "Immunity Shield",
+          "duration_minutes": 45,
+          "price": 449,
+          "description": "High-dose Vitamin C, Zinc, B-complex."
+        },
+        {
+          "name": "Energy & Focus",
+          "duration_minutes": 45,
+          "price": 499,
+          "description": "B12, B-complex, Magnesium, Amino acids."
+        },
+        {
+          "name": "Glow Drip",
+          "duration_minutes": 45,
+          "price": 549,
+          "description": "Glutathione + Vitamin C. Skin brightening."
+        },
+        {
+          "name": "Recovery Drip",
+          "duration_minutes": 45,
+          "price": 499,
+          "description": "Anti-nausea, Magnesium, B-complex, Saline. Post-workout or hangover."
+        },
+        {
+          "name": "Myers Cocktail",
+          "duration_minutes": 45,
+          "price": 549,
+          "description": "Classic wellness blend — Magnesium, B-vitamins, Vitamin C."
+        },
+        {
+          "name": "NAD+ Boost",
+          "duration_minutes": 90,
+          "price": 999,
+          "description": "Anti-aging, energy, brain clarity. Premium infusion."
+        },
+        {
+          "name": "Custom Drip",
+          "duration_minutes": 60,
+          "price": 599,
+          "description": "Doctor-designed based on consultation."
+        }
+      ]
+    },
+    {
+      "name": "IM Shots",
+      "services": [
+        {
+          "name": "B12 shot",
+          "duration_minutes": 10,
+          "price": 150,
+          "description": "Fast energy boost."
+        },
+        {
+          "name": "Glutathione shot",
+          "duration_minutes": 10,
+          "price": 200,
+          "description": "Skin brightening boost."
+        },
+        {
+          "name": "Vitamin D shot",
+          "duration_minutes": 10,
+          "price": 150,
+          "description": "Essential vitamin D boost."
+        },
+        {
+          "name": "Skinny shot (MIC)",
+          "duration_minutes": 10,
+          "price": 250,
+          "description": "Metabolism boost."
+        }
+      ]
+    }
+  ]
+}
